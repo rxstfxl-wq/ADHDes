@@ -1,0 +1,6 @@
+{
+  "name": "ADHDes",
+  "description": "Neuro-inclusive creative project workspace, AI moodboard studio, and community platform for ADHD, autistic, and spectrum creatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
